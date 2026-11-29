@@ -34,8 +34,8 @@
     },
     {
       "decada": 1970,
-      "tasa": 12.9,
-      "n": 70
+      "tasa": 12.7,
+      "n": 71
     },
     {
       "decada": 2010,
@@ -116,7 +116,7 @@
     {
       "rango": "110-125",
       "tasa": 8.7,
-      "n": 276
+      "n": 277
     },
     {
       "rango": "125-140",
@@ -138,35 +138,35 @@
   "variables_mas_importantes": [
     {
       "variable": "duracion",
-      "peso": 0.261
+      "peso": 0.272
     },
     {
       "variable": "decada",
-      "peso": 0.174
+      "peso": 0.171
     },
     {
       "variable": "Drama",
-      "peso": 0.077
+      "peso": 0.076
     },
     {
       "variable": "Acción",
-      "peso": 0.077
+      "peso": 0.067
     },
     {
       "variable": "Historia",
-      "peso": 0.07
-    },
-    {
-      "variable": "Crimen",
-      "peso": 0.041
+      "peso": 0.066
     },
     {
       "variable": "Comedia",
-      "peso": 0.04
+      "peso": 0.038
+    },
+    {
+      "variable": "Crimen",
+      "peso": 0.037
     },
     {
       "variable": "Terror",
-      "peso": 0.036
+      "peso": 0.034
     }
   ],
   "genre_rate_full": [
@@ -197,8 +197,8 @@
     },
     {
       "genero": "Terror",
-      "tasa": 11.8,
-      "n": 263
+      "tasa": 11.7,
+      "n": 264
     },
     {
       "genero": "Romance",
@@ -475,16 +475,22 @@
   ],
   "top_combos": [
     {
-      "director": "Christopher Miller",
-      "actor": "Jonah Hill",
+      "director": "Chad Stahelski",
+      "actor": "Ian McShane",
       "tasa": 100.0,
       "n": 2
     },
     {
-      "director": "Demian Rugna",
-      "actor": "Demián Salomón",
+      "director": "Ti West",
+      "actor": "Mia Goth",
       "tasa": 100.0,
-      "n": 2
+      "n": 3
+    },
+    {
+      "director": "Chad Stahelski",
+      "actor": "Lance Reddick",
+      "tasa": 100.0,
+      "n": 3
     },
     {
       "director": "Chad Stahelski",
@@ -493,16 +499,10 @@
       "n": 3
     },
     {
-      "director": "Christopher Miller",
-      "actor": "Ice Cube",
+      "director": "Chad Stahelski",
+      "actor": "Keanu Reeves",
       "tasa": 100.0,
-      "n": 2
-    },
-    {
-      "director": "Phil Lord",
-      "actor": "Ice Cube",
-      "tasa": 100.0,
-      "n": 2
+      "n": 4
     }
   ],
   "clusters_anio": [
