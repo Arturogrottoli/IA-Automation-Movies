@@ -44,8 +44,8 @@
     },
     {
       "decada": 1980,
-      "tasa": 9.8,
-      "n": 92
+      "tasa": 9.7,
+      "n": 93
     },
     {
       "decada": 1990,
@@ -105,8 +105,8 @@
     },
     {
       "rango": "80-95",
-      "tasa": 10.4,
-      "n": 289
+      "tasa": 10.3,
+      "n": 290
     },
     {
       "rango": "95-110",
@@ -138,35 +138,35 @@
   "variables_mas_importantes": [
     {
       "variable": "duracion",
-      "peso": 0.272
+      "peso": 0.278
     },
     {
       "variable": "decada",
       "peso": 0.171
     },
     {
-      "variable": "Drama",
-      "peso": 0.076
+      "variable": "Historia",
+      "peso": 0.069
     },
     {
-      "variable": "Acción",
+      "variable": "Drama",
       "peso": 0.067
     },
     {
-      "variable": "Historia",
+      "variable": "Acción",
       "peso": 0.066
     },
     {
-      "variable": "Comedia",
-      "peso": 0.038
+      "variable": "Crimen",
+      "peso": 0.042
     },
     {
-      "variable": "Crimen",
-      "peso": 0.037
+      "variable": "Comedia",
+      "peso": 0.042
     },
     {
       "variable": "Terror",
-      "peso": 0.034
+      "peso": 0.035
     }
   ],
   "genre_rate_full": [
@@ -233,7 +233,7 @@
     {
       "genero": "Drama",
       "tasa": 7.7,
-      "n": 517
+      "n": 518
     },
     {
       "genero": "Documental",
@@ -475,22 +475,16 @@
   ],
   "top_combos": [
     {
-      "director": "Chad Stahelski",
-      "actor": "Ian McShane",
+      "director": "Christopher Miller",
+      "actor": "Jonah Hill",
       "tasa": 100.0,
       "n": 2
     },
     {
-      "director": "Ti West",
-      "actor": "Mia Goth",
+      "director": "Demian Rugna",
+      "actor": "Demián Salomón",
       "tasa": 100.0,
-      "n": 3
-    },
-    {
-      "director": "Chad Stahelski",
-      "actor": "Lance Reddick",
-      "tasa": 100.0,
-      "n": 3
+      "n": 2
     },
     {
       "director": "Chad Stahelski",
@@ -499,10 +493,16 @@
       "n": 3
     },
     {
-      "director": "Chad Stahelski",
-      "actor": "Keanu Reeves",
+      "director": "Christopher Miller",
+      "actor": "Ice Cube",
       "tasa": 100.0,
-      "n": 4
+      "n": 2
+    },
+    {
+      "director": "Phil Lord",
+      "actor": "Ice Cube",
+      "tasa": 100.0,
+      "n": 2
     }
   ],
   "clusters_anio": [
