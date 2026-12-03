@@ -29,8 +29,8 @@
   "top_decadas": [
     {
       "decada": 2000,
-      "tasa": 14.0,
-      "n": 179
+      "tasa": 13.9,
+      "n": 180
     },
     {
       "decada": 1970,
@@ -111,7 +111,7 @@
     {
       "rango": "95-110",
       "tasa": 10.2,
-      "n": 362
+      "n": 363
     },
     {
       "rango": "110-125",
@@ -138,35 +138,35 @@
   "variables_mas_importantes": [
     {
       "variable": "duracion",
-      "peso": 0.278
+      "peso": 0.264
     },
     {
       "variable": "decada",
-      "peso": 0.171
-    },
-    {
-      "variable": "Historia",
-      "peso": 0.069
+      "peso": 0.17
     },
     {
       "variable": "Drama",
-      "peso": 0.067
+      "peso": 0.075
+    },
+    {
+      "variable": "Historia",
+      "peso": 0.07
     },
     {
       "variable": "Acción",
-      "peso": 0.066
+      "peso": 0.068
+    },
+    {
+      "variable": "Comedia",
+      "peso": 0.047
     },
     {
       "variable": "Crimen",
       "peso": 0.042
     },
     {
-      "variable": "Comedia",
-      "peso": 0.042
-    },
-    {
       "variable": "Terror",
-      "peso": 0.035
+      "peso": 0.038
     }
   ],
   "genre_rate_full": [
@@ -208,7 +208,7 @@
     {
       "genero": "Comedia",
       "tasa": 11.5,
-      "n": 357
+      "n": 358
     },
     {
       "genero": "Ciencia ficción",
@@ -233,7 +233,7 @@
     {
       "genero": "Drama",
       "tasa": 7.7,
-      "n": 518
+      "n": 519
     },
     {
       "genero": "Documental",
@@ -338,7 +338,7 @@
       "n": 6
     },
     {
-      "director": "Ethan Coen",
+      "director": "Paul Thomas Anderson",
       "tasa": 14.3,
       "n": 7
     },
@@ -348,12 +348,12 @@
       "n": 7
     },
     {
-      "director": "Paul Thomas Anderson",
-      "tasa": 14.3,
-      "n": 7
+      "director": "Wes Craven",
+      "tasa": 12.5,
+      "n": 8
     },
     {
-      "director": "Wes Craven",
+      "director": "Ethan Coen",
       "tasa": 12.5,
       "n": 8
     },
@@ -475,16 +475,22 @@
   ],
   "top_combos": [
     {
-      "director": "Christopher Miller",
-      "actor": "Jonah Hill",
+      "director": "Chad Stahelski",
+      "actor": "Ian McShane",
       "tasa": 100.0,
       "n": 2
     },
     {
-      "director": "Demian Rugna",
-      "actor": "Demián Salomón",
+      "director": "Ti West",
+      "actor": "Mia Goth",
       "tasa": 100.0,
-      "n": 2
+      "n": 3
+    },
+    {
+      "director": "Chad Stahelski",
+      "actor": "Lance Reddick",
+      "tasa": 100.0,
+      "n": 3
     },
     {
       "director": "Chad Stahelski",
@@ -493,16 +499,10 @@
       "n": 3
     },
     {
-      "director": "Christopher Miller",
-      "actor": "Ice Cube",
+      "director": "Chad Stahelski",
+      "actor": "Keanu Reeves",
       "tasa": 100.0,
-      "n": 2
-    },
-    {
-      "director": "Phil Lord",
-      "actor": "Ice Cube",
-      "tasa": 100.0,
-      "n": 2
+      "n": 4
     }
   ],
   "clusters_anio": [
@@ -566,7 +566,7 @@
       ],
       "decada_prom": 2003.0,
       "duracion_prom": 110.1,
-      "tasa_revision_prom": 21.2
+      "tasa_revision_prom": 21.1
     },
     {
       "cluster": 2,
