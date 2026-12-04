@@ -18,7 +18,7 @@
     {
       "genero": "Crimen",
       "tasa": 12.7,
-      "n": 244
+      "n": 245
     },
     {
       "genero": "Fantasía",
@@ -39,8 +39,8 @@
     },
     {
       "decada": 2010,
-      "tasa": 12.0,
-      "n": 359
+      "tasa": 11.9,
+      "n": 360
     },
     {
       "decada": 1980,
@@ -49,8 +49,8 @@
     },
     {
       "decada": 1990,
-      "tasa": 9.6,
-      "n": 125
+      "tasa": 9.5,
+      "n": 126
     }
   ],
   "top_directores": [
@@ -96,12 +96,12 @@
     }
   ],
   "duracion_revisitadas": 111.0,
-  "duracion_no_revisitadas": 109.6,
+  "duracion_no_revisitadas": 109.5,
   "tasa_por_duracion": [
     {
       "rango": "<80",
-      "tasa": 6.5,
-      "n": 46
+      "tasa": 6.4,
+      "n": 47
     },
     {
       "rango": "80-95",
@@ -111,7 +111,7 @@
     {
       "rango": "95-110",
       "tasa": 10.2,
-      "n": 363
+      "n": 364
     },
     {
       "rango": "110-125",
@@ -138,35 +138,35 @@
   "variables_mas_importantes": [
     {
       "variable": "duracion",
-      "peso": 0.264
+      "peso": 0.255
     },
     {
       "variable": "decada",
-      "peso": 0.17
-    },
-    {
-      "variable": "Drama",
-      "peso": 0.075
-    },
-    {
-      "variable": "Historia",
-      "peso": 0.07
+      "peso": 0.174
     },
     {
       "variable": "Acción",
-      "peso": 0.068
+      "peso": 0.075
     },
     {
-      "variable": "Comedia",
-      "peso": 0.047
+      "variable": "Drama",
+      "peso": 0.072
+    },
+    {
+      "variable": "Historia",
+      "peso": 0.069
     },
     {
       "variable": "Crimen",
-      "peso": 0.042
+      "peso": 0.047
+    },
+    {
+      "variable": "Comedia",
+      "peso": 0.04
     },
     {
       "variable": "Terror",
-      "peso": 0.038
+      "peso": 0.035
     }
   ],
   "genre_rate_full": [
@@ -188,7 +188,7 @@
     {
       "genero": "Crimen",
       "tasa": 12.7,
-      "n": 244
+      "n": 245
     },
     {
       "genero": "Fantasía",
@@ -233,12 +233,12 @@
     {
       "genero": "Drama",
       "tasa": 7.7,
-      "n": 519
+      "n": 520
     },
     {
       "genero": "Documental",
       "tasa": 7.1,
-      "n": 98
+      "n": 99
     },
     {
       "genero": "Música",
@@ -338,14 +338,14 @@
       "n": 6
     },
     {
-      "director": "Paul Thomas Anderson",
+      "director": "Joel Coen",
       "tasa": 14.3,
       "n": 7
     },
     {
-      "director": "Joel Coen",
-      "tasa": 14.3,
-      "n": 7
+      "director": "Paul Thomas Anderson",
+      "tasa": 12.5,
+      "n": 8
     },
     {
       "director": "Wes Craven",
@@ -475,34 +475,34 @@
   ],
   "top_combos": [
     {
-      "director": "Chad Stahelski",
-      "actor": "Ian McShane",
+      "director": "Demian Rugna",
+      "actor": "Demián Salomón",
       "tasa": 100.0,
       "n": 2
     },
     {
-      "director": "Ti West",
-      "actor": "Mia Goth",
+      "director": "Christopher Miller",
+      "actor": "Jonah Hill",
       "tasa": 100.0,
-      "n": 3
-    },
-    {
-      "director": "Chad Stahelski",
-      "actor": "Lance Reddick",
-      "tasa": 100.0,
-      "n": 3
-    },
-    {
-      "director": "Chad Stahelski",
-      "actor": "Laurence Fishburne",
-      "tasa": 100.0,
-      "n": 3
+      "n": 2
     },
     {
       "director": "Chad Stahelski",
       "actor": "Keanu Reeves",
       "tasa": 100.0,
       "n": 4
+    },
+    {
+      "director": "Andrew Adamson",
+      "actor": "Mike Myers",
+      "tasa": 100.0,
+      "n": 2
+    },
+    {
+      "director": "Andrew Adamson",
+      "actor": "Eddie Murphy",
+      "tasa": 100.0,
+      "n": 2
     }
   ],
   "clusters_anio": [
