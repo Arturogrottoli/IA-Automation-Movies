@@ -18,7 +18,7 @@
     {
       "genero": "Crimen",
       "tasa": 13.0,
-      "n": 246
+      "n": 247
     },
     {
       "genero": "Fantasía",
@@ -111,7 +111,7 @@
     {
       "rango": "95-110",
       "tasa": 10.4,
-      "n": 365
+      "n": 366
     },
     {
       "rango": "110-125",
@@ -138,7 +138,7 @@
   "variables_mas_importantes": [
     {
       "variable": "duracion",
-      "peso": 0.262
+      "peso": 0.264
     },
     {
       "variable": "decada",
@@ -146,23 +146,23 @@
     },
     {
       "variable": "Acción",
-      "peso": 0.082
+      "peso": 0.08
     },
     {
       "variable": "Drama",
-      "peso": 0.074
+      "peso": 0.077
     },
     {
       "variable": "Historia",
-      "peso": 0.067
+      "peso": 0.063
     },
     {
       "variable": "Crimen",
-      "peso": 0.047
+      "peso": 0.052
     },
     {
       "variable": "Comedia",
-      "peso": 0.044
+      "peso": 0.04
     },
     {
       "variable": "Terror",
@@ -188,7 +188,7 @@
     {
       "genero": "Crimen",
       "tasa": 13.0,
-      "n": 246
+      "n": 247
     },
     {
       "genero": "Fantasía",
@@ -217,8 +217,8 @@
     },
     {
       "genero": "Suspense",
-      "tasa": 10.7,
-      "n": 375
+      "tasa": 10.6,
+      "n": 376
     },
     {
       "genero": "Misterio",
@@ -233,7 +233,7 @@
     {
       "genero": "Drama",
       "tasa": 7.7,
-      "n": 521
+      "n": 522
     },
     {
       "genero": "Documental",
