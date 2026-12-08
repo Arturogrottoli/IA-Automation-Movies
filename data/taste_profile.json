@@ -7,8 +7,8 @@
     },
     {
       "genero": "Acción",
-      "tasa": 14.9,
-      "n": 235
+      "tasa": 14.8,
+      "n": 236
     },
     {
       "genero": "Familia",
@@ -17,8 +17,8 @@
     },
     {
       "genero": "Crimen",
-      "tasa": 13.0,
-      "n": 247
+      "tasa": 12.9,
+      "n": 248
     },
     {
       "genero": "Fantasía",
@@ -120,8 +120,8 @@
     },
     {
       "rango": "125-140",
-      "tasa": 10.6,
-      "n": 113
+      "tasa": 10.5,
+      "n": 114
     },
     {
       "rango": "140-160",
@@ -138,35 +138,35 @@
   "variables_mas_importantes": [
     {
       "variable": "duracion",
-      "peso": 0.264
+      "peso": 0.265
     },
     {
       "variable": "decada",
-      "peso": 0.163
-    },
-    {
-      "variable": "Acción",
-      "peso": 0.08
+      "peso": 0.164
     },
     {
       "variable": "Drama",
-      "peso": 0.077
+      "peso": 0.076
+    },
+    {
+      "variable": "Acción",
+      "peso": 0.075
     },
     {
       "variable": "Historia",
-      "peso": 0.063
+      "peso": 0.07
     },
     {
       "variable": "Crimen",
-      "peso": 0.052
+      "peso": 0.05
     },
     {
       "variable": "Comedia",
-      "peso": 0.04
+      "peso": 0.038
     },
     {
       "variable": "Terror",
-      "peso": 0.037
+      "peso": 0.036
     }
   ],
   "genre_rate_full": [
@@ -177,8 +177,8 @@
     },
     {
       "genero": "Acción",
-      "tasa": 14.9,
-      "n": 235
+      "tasa": 14.8,
+      "n": 236
     },
     {
       "genero": "Familia",
@@ -187,8 +187,8 @@
     },
     {
       "genero": "Crimen",
-      "tasa": 13.0,
-      "n": 247
+      "tasa": 12.9,
+      "n": 248
     },
     {
       "genero": "Fantasía",
@@ -218,7 +218,7 @@
     {
       "genero": "Suspense",
       "tasa": 10.6,
-      "n": 376
+      "n": 377
     },
     {
       "genero": "Misterio",
@@ -232,8 +232,8 @@
     },
     {
       "genero": "Drama",
-      "tasa": 7.7,
-      "n": 522
+      "tasa": 7.6,
+      "n": 523
     },
     {
       "genero": "Documental",
