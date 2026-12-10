@@ -475,34 +475,34 @@
   ],
   "top_combos": [
     {
-      "director": "Demian Rugna",
-      "actor": "Demián Salomón",
+      "director": "Ti West",
+      "actor": "Mia Goth",
+      "tasa": 100.0,
+      "n": 3
+    },
+    {
+      "director": "Chad Stahelski",
+      "actor": "Ian McShane",
       "tasa": 100.0,
       "n": 2
     },
     {
-      "director": "Christopher Miller",
-      "actor": "Jonah Hill",
+      "director": "Chad Stahelski",
+      "actor": "Laurence Fishburne",
       "tasa": 100.0,
-      "n": 2
+      "n": 3
+    },
+    {
+      "director": "Chad Stahelski",
+      "actor": "Lance Reddick",
+      "tasa": 100.0,
+      "n": 3
     },
     {
       "director": "Chad Stahelski",
       "actor": "Keanu Reeves",
       "tasa": 100.0,
       "n": 4
-    },
-    {
-      "director": "Andrew Adamson",
-      "actor": "Mike Myers",
-      "tasa": 100.0,
-      "n": 2
-    },
-    {
-      "director": "Andrew Adamson",
-      "actor": "Eddie Murphy",
-      "tasa": 100.0,
-      "n": 2
     }
   ],
   "clusters_anio": [
