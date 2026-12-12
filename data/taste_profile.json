@@ -49,8 +49,8 @@
     },
     {
       "decada": 1980,
-      "tasa": 9.7,
-      "n": 93
+      "tasa": 9.6,
+      "n": 94
     }
   ],
   "top_directores": [
@@ -106,7 +106,7 @@
     {
       "rango": "80-95",
       "tasa": 10.3,
-      "n": 290
+      "n": 291
     },
     {
       "rango": "95-110",
@@ -138,35 +138,35 @@
   "variables_mas_importantes": [
     {
       "variable": "duracion",
-      "peso": 0.265
+      "peso": 0.251
     },
     {
       "variable": "decada",
-      "peso": 0.164
-    },
-    {
-      "variable": "Drama",
-      "peso": 0.076
+      "peso": 0.168
     },
     {
       "variable": "Acción",
-      "peso": 0.075
+      "peso": 0.081
+    },
+    {
+      "variable": "Drama",
+      "peso": 0.073
     },
     {
       "variable": "Historia",
-      "peso": 0.07
+      "peso": 0.066
     },
     {
       "variable": "Crimen",
-      "peso": 0.05
+      "peso": 0.053
     },
     {
       "variable": "Comedia",
-      "peso": 0.038
+      "peso": 0.04
     },
     {
       "variable": "Terror",
-      "peso": 0.036
+      "peso": 0.038
     }
   ],
   "genre_rate_full": [
@@ -198,7 +198,7 @@
     {
       "genero": "Terror",
       "tasa": 11.7,
-      "n": 264
+      "n": 265
     },
     {
       "genero": "Romance",
@@ -212,8 +212,8 @@
     },
     {
       "genero": "Ciencia ficción",
-      "tasa": 10.7,
-      "n": 140
+      "tasa": 10.6,
+      "n": 141
     },
     {
       "genero": "Suspense",
@@ -343,17 +343,12 @@
       "n": 7
     },
     {
-      "director": "Paul Thomas Anderson",
-      "tasa": 12.5,
-      "n": 8
-    },
-    {
-      "director": "Wes Craven",
-      "tasa": 12.5,
-      "n": 8
-    },
-    {
       "director": "Ethan Coen",
+      "tasa": 12.5,
+      "n": 8
+    },
+    {
+      "director": "Paul Thomas Anderson",
       "tasa": 12.5,
       "n": 8
     },
@@ -361,6 +356,11 @@
       "director": "John Carpenter",
       "tasa": 12.5,
       "n": 8
+    },
+    {
+      "director": "Wes Craven",
+      "tasa": 11.1,
+      "n": 9
     },
     {
       "director": "David Fincher",
@@ -475,16 +475,16 @@
   ],
   "top_combos": [
     {
-      "director": "Demian Rugna",
-      "actor": "Demián Salomón",
+      "director": "Chad Stahelski",
+      "actor": "Laurence Fishburne",
       "tasa": 100.0,
-      "n": 2
+      "n": 3
     },
     {
-      "director": "Christopher Miller",
-      "actor": "Jonah Hill",
+      "director": "Chad Stahelski",
+      "actor": "Lance Reddick",
       "tasa": 100.0,
-      "n": 2
+      "n": 3
     },
     {
       "director": "Chad Stahelski",
@@ -493,14 +493,14 @@
       "n": 4
     },
     {
-      "director": "Andrew Adamson",
-      "actor": "Mike Myers",
+      "director": "Christopher Miller",
+      "actor": "Jonah Hill",
       "tasa": 100.0,
       "n": 2
     },
     {
-      "director": "Andrew Adamson",
-      "actor": "Eddie Murphy",
+      "director": "Phil Lord",
+      "actor": "Ice Cube",
       "tasa": 100.0,
       "n": 2
     }
