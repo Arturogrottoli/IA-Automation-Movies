@@ -5,6 +5,8 @@ import { BarChart } from '../shared/bar-chart/bar-chart';
 
 type Granularidad = 'dia' | 'semana' | 'mes' | 'anio';
 
+const MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+
 const fmtFecha = (iso: string): string => `${iso.slice(8, 10)}/${iso.slice(5, 7)}`;
 
 /** Lunes de la semana ISO que contiene `fecha` (YYYY-MM-DD) — todo en UTC, sin líos de timezone. */
@@ -38,7 +40,7 @@ const GRANULARIDADES: { value: Granularidad; label: string; titulo: string }[] =
 })
 export class PlacaKpis {
   protected readonly granularidades = GRANULARIDADES;
-  protected readonly granularidad = signal<Granularidad>('dia');
+  protected readonly granularidad = signal<Granularidad>('semana');
 
   protected readonly botInstances = computed<WatchInstance[]>(() =>
     this.catalog
@@ -69,29 +71,34 @@ export class PlacaKpis {
 
   protected readonly pico = computed(() => Math.max(0, ...this.porDiaExacto().values()));
 
-  /** El gráfico: reagrupa `porDiaExacto` según la granularidad elegida. */
+  /**
+   * El gráfico: reagrupa `porDiaExacto` según la granularidad elegida. Recorre
+   * todos los días entre el primero y el último registro, así los períodos sin
+   * registros aparecen en cero y el eje es tiempo real (no solo días con datos).
+   */
   protected readonly porPeriodo = computed<ChartEntry[]>(() => {
+    const p = this.primero();
+    const u = this.ultimo();
+    if (!p || !u) return [];
     const g = this.granularidad();
-    if (g === 'dia') {
-      return [...this.porDiaExacto().entries()]
-        .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
-        .map(([fecha, value]) => ({ label: fmtFecha(fecha), value }));
-    }
-    const bucketOf = g === 'semana' ? inicioDeSemana : g === 'mes' ? (f: string) => f.slice(0, 7) : (f: string) => f.slice(0, 4);
+    const bucketOf =
+      g === 'dia' ? (f: string) => f : g === 'semana' ? inicioDeSemana : g === 'mes' ? (f: string) => f.slice(0, 7) : (f: string) => f.slice(0, 4);
     const labelOf =
-      g === 'semana'
-        ? (b: string) => fmtFecha(b)
+      g === 'dia' || g === 'semana'
+        ? fmtFecha
         : g === 'mes'
-          ? (b: string) => b
+          ? (b: string) => `${MESES[Number(b.slice(5, 7)) - 1]} ${b.slice(2, 4)}`
           : (b: string) => b;
     const map = new Map<string, number>();
-    for (const [fecha, count] of this.porDiaExacto()) {
+    const dias = this.porDiaExacto();
+    const d = new Date(p + 'T00:00:00Z');
+    const fin = new Date(u + 'T00:00:00Z');
+    for (; d <= fin; d.setUTCDate(d.getUTCDate() + 1)) {
+      const fecha = d.toISOString().slice(0, 10);
       const bucket = bucketOf(fecha);
-      map.set(bucket, (map.get(bucket) ?? 0) + count);
+      map.set(bucket, (map.get(bucket) ?? 0) + (dias.get(fecha) ?? 0));
     }
-    return [...map.entries()]
-      .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
-      .map(([bucket, value]) => ({ label: labelOf(bucket), value }));
+    return [...map.entries()].map(([bucket, value]) => ({ label: labelOf(bucket), value }));
   });
 
   protected readonly tituloGrafico = computed(

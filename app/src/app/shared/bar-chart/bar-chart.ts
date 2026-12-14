@@ -11,6 +11,9 @@ interface VBar {
   valueY: number;
   labelY: number;
   soft: boolean;
+  /** En series densas (muchas barras) se ocultan los valores y se ralean las etiquetas para que no se encimen. */
+  showValue: boolean;
+  showLabel: boolean;
   entry: ChartEntry;
 }
 
@@ -89,11 +92,17 @@ export class BarChart {
     const entries = this.entries();
     const max = Math.max(...entries.map((e) => e.value), 1);
     const n = entries.length || 1;
-    const bw = (V_WIDTH - V_PAD_L - V_PAD_R - V_GAP * (n - 1)) / n;
+    const slot = (V_WIDTH - V_PAD_L - V_PAD_R + V_GAP) / n;
+    // Con pocas barras, el hueco fijo de siempre; con muchas, un hueco proporcional
+    // (si no, las barras quedan como alambres).
+    const gap = slot >= 3 * V_GAP ? V_GAP : Math.max(1, slot * 0.3);
+    const bw = (V_WIDTH - V_PAD_L - V_PAD_R - gap * (n - 1)) / n;
+    const showValues = slot >= 22;
+    const labelStep = Math.max(1, Math.ceil(42 / slot));
     const scaleY = (v: number) => (V_HEIGHT - V_PAD_B - V_PAD_T) * (v / max);
     return entries.map((entry, i) => {
-      const x = V_PAD_L + i * (bw + V_GAP);
-      const height = Math.max(scaleY(entry.value), 1.5);
+      const x = V_PAD_L + i * (bw + gap);
+      const height = entry.value > 0 ? Math.max(scaleY(entry.value), 1.5) : 0;
       const y = V_HEIGHT - V_PAD_B - height;
       return {
         x,
@@ -104,6 +113,9 @@ export class BarChart {
         valueY: y - 5,
         labelY: V_HEIGHT - V_PAD_B + 15,
         soft: this.softKey() != null && entry.label === this.softKey(),
+        showValue: showValues,
+        // En series densas, las etiquetas arrancan medio paso adentro (la primera no queda cortada en el borde).
+        showLabel: labelStep === 1 || i % labelStep === Math.floor(labelStep / 2),
         entry,
       };
     });

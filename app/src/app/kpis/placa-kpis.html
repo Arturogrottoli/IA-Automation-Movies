@@ -38,7 +38,7 @@
             (change)="setGranularidad($any($event.target).value)"
           >
             @for (g of granularidades; track g.value) {
-              <option [value]="g.value">{{ g.label }}</option>
+              <option [value]="g.value" [selected]="g.value === granularidad()">{{ g.label }}</option>
             }
           </select>
         </div>
