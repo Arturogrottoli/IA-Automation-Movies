@@ -18,7 +18,7 @@
     {
       "genero": "Crimen",
       "tasa": 12.9,
-      "n": 248
+      "n": 249
     },
     {
       "genero": "Fantasía",
@@ -29,8 +29,8 @@
   "top_decadas": [
     {
       "decada": 2000,
-      "tasa": 13.9,
-      "n": 180
+      "tasa": 13.8,
+      "n": 181
     },
     {
       "decada": 1970,
@@ -40,7 +40,7 @@
     {
       "decada": 2010,
       "tasa": 11.9,
-      "n": 360
+      "n": 361
     },
     {
       "decada": 1990,
@@ -85,7 +85,7 @@
       "n": 4
     },
     {
-      "director": "Robert Eggers",
+      "director": "Lucrecia Martel",
       "tasa": 25.0,
       "n": 4
     },
@@ -105,8 +105,8 @@
     },
     {
       "rango": "80-95",
-      "tasa": 10.3,
-      "n": 291
+      "tasa": 10.2,
+      "n": 293
     },
     {
       "rango": "95-110",
@@ -130,43 +130,43 @@
     },
     {
       "rango": "160+",
-      "tasa": 21.6,
-      "n": 37
+      "tasa": 21.1,
+      "n": 38
     }
   ],
   "nota_duracion": "El salto en peliculas de 160+ min es casi todo Scorsese y Tarantino: la duracion es un proxy del director, no la causa.",
   "variables_mas_importantes": [
     {
       "variable": "duracion",
-      "peso": 0.251
+      "peso": 0.265
     },
     {
       "variable": "decada",
-      "peso": 0.168
-    },
-    {
-      "variable": "Acción",
-      "peso": 0.081
+      "peso": 0.161
     },
     {
       "variable": "Drama",
-      "peso": 0.073
+      "peso": 0.076
+    },
+    {
+      "variable": "Acción",
+      "peso": 0.075
     },
     {
       "variable": "Historia",
-      "peso": 0.066
+      "peso": 0.068
     },
     {
       "variable": "Crimen",
-      "peso": 0.053
+      "peso": 0.045
     },
     {
       "variable": "Comedia",
-      "peso": 0.04
+      "peso": 0.043
     },
     {
       "variable": "Terror",
-      "peso": 0.038
+      "peso": 0.042
     }
   ],
   "genre_rate_full": [
@@ -188,7 +188,7 @@
     {
       "genero": "Crimen",
       "tasa": 12.9,
-      "n": 248
+      "n": 249
     },
     {
       "genero": "Fantasía",
@@ -198,7 +198,7 @@
     {
       "genero": "Terror",
       "tasa": 11.7,
-      "n": 265
+      "n": 266
     },
     {
       "genero": "Romance",
@@ -218,7 +218,7 @@
     {
       "genero": "Suspense",
       "tasa": 10.6,
-      "n": 377
+      "n": 378
     },
     {
       "genero": "Misterio",
@@ -233,12 +233,12 @@
     {
       "genero": "Drama",
       "tasa": 7.6,
-      "n": 523
+      "n": 524
     },
     {
       "genero": "Documental",
-      "tasa": 7.1,
-      "n": 99
+      "tasa": 7.0,
+      "n": 100
     },
     {
       "genero": "Música",
@@ -288,7 +288,7 @@
       "n": 4
     },
     {
-      "director": "Robert Eggers",
+      "director": "Lucrecia Martel",
       "tasa": 25.0,
       "n": 4
     },
@@ -298,7 +298,7 @@
       "n": 4
     },
     {
-      "director": "Lucrecia Martel",
+      "director": "Robert Eggers",
       "tasa": 25.0,
       "n": 4
     },
@@ -308,14 +308,14 @@
       "n": 4
     },
     {
-      "director": "Yorgos Lanthimos",
-      "tasa": 25.0,
-      "n": 8
-    },
-    {
       "director": "Martin Scorsese",
       "tasa": 24.0,
       "n": 25
+    },
+    {
+      "director": "Yorgos Lanthimos",
+      "tasa": 22.2,
+      "n": 9
     },
     {
       "director": "Edgar Wright",
@@ -475,25 +475,19 @@
   ],
   "top_combos": [
     {
-      "director": "Chad Stahelski",
-      "actor": "Laurence Fishburne",
+      "director": "Andrew Adamson",
+      "actor": "Cameron Diaz",
       "tasa": 100.0,
-      "n": 3
+      "n": 2
     },
     {
-      "director": "Chad Stahelski",
-      "actor": "Lance Reddick",
+      "director": "Quentin Tarantino",
+      "actor": "Harvey Keitel",
       "tasa": 100.0,
-      "n": 3
+      "n": 2
     },
     {
-      "director": "Chad Stahelski",
-      "actor": "Keanu Reeves",
-      "tasa": 100.0,
-      "n": 4
-    },
-    {
-      "director": "Christopher Miller",
+      "director": "Phil Lord",
       "actor": "Jonah Hill",
       "tasa": 100.0,
       "n": 2
@@ -501,6 +495,12 @@
     {
       "director": "Phil Lord",
       "actor": "Ice Cube",
+      "tasa": 100.0,
+      "n": 2
+    },
+    {
+      "director": "Phil Lord",
+      "actor": "Channing Tatum",
       "tasa": 100.0,
       "n": 2
     }
@@ -566,7 +566,7 @@
       ],
       "decada_prom": 2003.0,
       "duracion_prom": 110.1,
-      "tasa_revision_prom": 21.3
+      "tasa_revision_prom": 21.2
     },
     {
       "cluster": 2,
