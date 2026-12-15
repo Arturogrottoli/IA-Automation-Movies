@@ -80,12 +80,12 @@
       "n": 5
     },
     {
-      "director": "Asif Kapadia",
-      "tasa": 25.0,
-      "n": 4
+      "director": "Sidney Lumet",
+      "tasa": 28.6,
+      "n": 7
     },
     {
-      "director": "Lucrecia Martel",
+      "director": "Asif Kapadia",
       "tasa": 25.0,
       "n": 4
     },
@@ -283,12 +283,12 @@
       "n": 5
     },
     {
-      "director": "Asif Kapadia",
-      "tasa": 25.0,
-      "n": 4
+      "director": "Sidney Lumet",
+      "tasa": 28.6,
+      "n": 7
     },
     {
-      "director": "Lucrecia Martel",
+      "director": "Asif Kapadia",
       "tasa": 25.0,
       "n": 4
     },
@@ -298,12 +298,17 @@
       "n": 4
     },
     {
-      "director": "Robert Eggers",
+      "director": "Lucrecia Martel",
       "tasa": 25.0,
       "n": 4
     },
     {
       "director": "Sam Raimi",
+      "tasa": 25.0,
+      "n": 4
+    },
+    {
+      "director": "Robert Eggers",
       "tasa": 25.0,
       "n": 4
     },
@@ -318,6 +323,11 @@
       "n": 9
     },
     {
+      "director": "Tim Burton",
+      "tasa": 20.0,
+      "n": 5
+    },
+    {
       "director": "Edgar Wright",
       "tasa": 20.0,
       "n": 5
@@ -326,16 +336,6 @@
       "director": "Adam McKay",
       "tasa": 20.0,
       "n": 5
-    },
-    {
-      "director": "Tim Burton",
-      "tasa": 20.0,
-      "n": 5
-    },
-    {
-      "director": "Sidney Lumet",
-      "tasa": 16.7,
-      "n": 6
     },
     {
       "director": "Joel Coen",
@@ -475,26 +475,26 @@
   ],
   "top_combos": [
     {
-      "director": "Andrew Adamson",
-      "actor": "Cameron Diaz",
+      "director": "Demian Rugna",
+      "actor": "Demián Salomón",
       "tasa": 100.0,
       "n": 2
     },
     {
-      "director": "Quentin Tarantino",
-      "actor": "Harvey Keitel",
+      "director": "Andrew Adamson",
+      "actor": "Eddie Murphy",
       "tasa": 100.0,
       "n": 2
+    },
+    {
+      "director": "Chad Stahelski",
+      "actor": "Keanu Reeves",
+      "tasa": 100.0,
+      "n": 4
     },
     {
       "director": "Phil Lord",
       "actor": "Jonah Hill",
-      "tasa": 100.0,
-      "n": 2
-    },
-    {
-      "director": "Phil Lord",
-      "actor": "Ice Cube",
       "tasa": 100.0,
       "n": 2
     },
