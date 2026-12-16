@@ -49,8 +49,8 @@
     },
     {
       "decada": 1980,
-      "tasa": 9.6,
-      "n": 94
+      "tasa": 9.5,
+      "n": 95
     }
   ],
   "top_directores": [
@@ -106,7 +106,7 @@
     {
       "rango": "80-95",
       "tasa": 10.2,
-      "n": 293
+      "n": 294
     },
     {
       "rango": "95-110",
@@ -138,35 +138,35 @@
   "variables_mas_importantes": [
     {
       "variable": "duracion",
-      "peso": 0.265
+      "peso": 0.253
     },
     {
       "variable": "decada",
-      "peso": 0.161
-    },
-    {
-      "variable": "Drama",
-      "peso": 0.076
+      "peso": 0.17
     },
     {
       "variable": "Acción",
-      "peso": 0.075
+      "peso": 0.083
+    },
+    {
+      "variable": "Drama",
+      "peso": 0.072
     },
     {
       "variable": "Historia",
-      "peso": 0.068
+      "peso": 0.061
     },
     {
       "variable": "Crimen",
-      "peso": 0.045
+      "peso": 0.049
     },
     {
       "variable": "Comedia",
-      "peso": 0.043
+      "peso": 0.04
     },
     {
       "variable": "Terror",
-      "peso": 0.042
+      "peso": 0.037
     }
   ],
   "genre_rate_full": [
@@ -207,8 +207,8 @@
     },
     {
       "genero": "Comedia",
-      "tasa": 11.5,
-      "n": 358
+      "tasa": 11.4,
+      "n": 359
     },
     {
       "genero": "Ciencia ficción",
@@ -475,14 +475,14 @@
   ],
   "top_combos": [
     {
-      "director": "Ti West",
-      "actor": "Mia Goth",
+      "director": "Demian Rugna",
+      "actor": "Demián Salomón",
       "tasa": 100.0,
-      "n": 3
+      "n": 2
     },
     {
-      "director": "Chad Stahelski",
-      "actor": "Ian McShane",
+      "director": "Andrew Adamson",
+      "actor": "Eddie Murphy",
       "tasa": 100.0,
       "n": 2
     },
@@ -493,14 +493,14 @@
       "n": 4
     },
     {
-      "director": "Demian Rugna",
-      "actor": "Demián Salomón",
+      "director": "Phil Lord",
+      "actor": "Jonah Hill",
       "tasa": 100.0,
       "n": 2
     },
     {
       "director": "Phil Lord",
-      "actor": "Jonah Hill",
+      "actor": "Channing Tatum",
       "tasa": 100.0,
       "n": 2
     }
