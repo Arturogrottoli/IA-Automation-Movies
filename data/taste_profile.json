@@ -475,14 +475,14 @@
   ],
   "top_combos": [
     {
-      "director": "Demian Rugna",
-      "actor": "Demián Salomón",
+      "director": "Ti West",
+      "actor": "Mia Goth",
       "tasa": 100.0,
-      "n": 2
+      "n": 3
     },
     {
-      "director": "Andrew Adamson",
-      "actor": "Eddie Murphy",
+      "director": "Chad Stahelski",
+      "actor": "Ian McShane",
       "tasa": 100.0,
       "n": 2
     },
@@ -493,14 +493,14 @@
       "n": 4
     },
     {
-      "director": "Phil Lord",
-      "actor": "Jonah Hill",
+      "director": "Demian Rugna",
+      "actor": "Demián Salomón",
       "tasa": 100.0,
       "n": 2
     },
     {
       "director": "Phil Lord",
-      "actor": "Channing Tatum",
+      "actor": "Jonah Hill",
       "tasa": 100.0,
       "n": 2
     }
