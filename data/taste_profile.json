@@ -120,8 +120,8 @@
     },
     {
       "rango": "125-140",
-      "tasa": 10.5,
-      "n": 114
+      "tasa": 10.4,
+      "n": 115
     },
     {
       "rango": "140-160",
@@ -138,35 +138,35 @@
   "variables_mas_importantes": [
     {
       "variable": "duracion",
-      "peso": 0.253
+      "peso": 0.259
     },
     {
       "variable": "decada",
-      "peso": 0.17
+      "peso": 0.169
     },
     {
       "variable": "Acción",
-      "peso": 0.083
-    },
-    {
-      "variable": "Drama",
-      "peso": 0.072
+      "peso": 0.075
     },
     {
       "variable": "Historia",
-      "peso": 0.061
+      "peso": 0.072
+    },
+    {
+      "variable": "Drama",
+      "peso": 0.071
     },
     {
       "variable": "Crimen",
       "peso": 0.049
     },
     {
-      "variable": "Comedia",
-      "peso": 0.04
+      "variable": "Terror",
+      "peso": 0.044
     },
     {
-      "variable": "Terror",
-      "peso": 0.037
+      "variable": "Comedia",
+      "peso": 0.041
     }
   ],
   "genre_rate_full": [
@@ -233,7 +233,7 @@
     {
       "genero": "Drama",
       "tasa": 7.6,
-      "n": 524
+      "n": 525
     },
     {
       "genero": "Documental",
@@ -247,8 +247,8 @@
     },
     {
       "genero": "Historia",
-      "tasa": 1.8,
-      "n": 57
+      "tasa": 1.7,
+      "n": 58
     },
     {
       "genero": "Bélica",
@@ -475,32 +475,32 @@
   ],
   "top_combos": [
     {
-      "director": "Demian Rugna",
-      "actor": "Demián Salomón",
+      "director": "Phil Lord",
+      "actor": "Ice Cube",
       "tasa": 100.0,
       "n": 2
     },
     {
-      "director": "Andrew Adamson",
-      "actor": "Eddie Murphy",
+      "director": "Christopher Miller",
+      "actor": "Channing Tatum",
+      "tasa": 100.0,
+      "n": 2
+    },
+    {
+      "director": "Quentin Tarantino",
+      "actor": "Harvey Keitel",
       "tasa": 100.0,
       "n": 2
     },
     {
       "director": "Chad Stahelski",
-      "actor": "Keanu Reeves",
+      "actor": "Laurence Fishburne",
       "tasa": 100.0,
-      "n": 4
+      "n": 3
     },
     {
-      "director": "Phil Lord",
+      "director": "Christopher Miller",
       "actor": "Jonah Hill",
-      "tasa": 100.0,
-      "n": 2
-    },
-    {
-      "director": "Phil Lord",
-      "actor": "Channing Tatum",
       "tasa": 100.0,
       "n": 2
     }
