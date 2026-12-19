@@ -17,8 +17,8 @@
     },
     {
       "genero": "Crimen",
-      "tasa": 12.9,
-      "n": 249
+      "tasa": 12.8,
+      "n": 250
     },
     {
       "genero": "Fantasía",
@@ -40,12 +40,12 @@
     {
       "decada": 2010,
       "tasa": 11.9,
-      "n": 361
+      "n": 362
     },
     {
       "decada": 1990,
-      "tasa": 10.3,
-      "n": 126
+      "tasa": 10.2,
+      "n": 127
     },
     {
       "decada": 1980,
@@ -106,7 +106,7 @@
     {
       "rango": "80-95",
       "tasa": 10.2,
-      "n": 294
+      "n": 295
     },
     {
       "rango": "95-110",
@@ -115,8 +115,8 @@
     },
     {
       "rango": "110-125",
-      "tasa": 8.7,
-      "n": 277
+      "tasa": 8.6,
+      "n": 278
     },
     {
       "rango": "125-140",
@@ -138,35 +138,35 @@
   "variables_mas_importantes": [
     {
       "variable": "duracion",
-      "peso": 0.259
+      "peso": 0.266
     },
     {
       "variable": "decada",
-      "peso": 0.169
+      "peso": 0.163
     },
     {
       "variable": "Acción",
-      "peso": 0.075
+      "peso": 0.082
     },
     {
       "variable": "Historia",
-      "peso": 0.072
-    },
-    {
-      "variable": "Drama",
       "peso": 0.071
     },
     {
-      "variable": "Crimen",
-      "peso": 0.049
+      "variable": "Drama",
+      "peso": 0.07
     },
     {
-      "variable": "Terror",
-      "peso": 0.044
+      "variable": "Crimen",
+      "peso": 0.045
     },
     {
       "variable": "Comedia",
-      "peso": 0.041
+      "peso": 0.035
+    },
+    {
+      "variable": "Terror",
+      "peso": 0.034
     }
   ],
   "genre_rate_full": [
@@ -187,8 +187,8 @@
     },
     {
       "genero": "Crimen",
-      "tasa": 12.9,
-      "n": 249
+      "tasa": 12.8,
+      "n": 250
     },
     {
       "genero": "Fantasía",
@@ -208,7 +208,7 @@
     {
       "genero": "Comedia",
       "tasa": 11.4,
-      "n": 359
+      "n": 360
     },
     {
       "genero": "Ciencia ficción",
@@ -217,8 +217,8 @@
     },
     {
       "genero": "Suspense",
-      "tasa": 10.6,
-      "n": 378
+      "tasa": 10.5,
+      "n": 380
     },
     {
       "genero": "Misterio",
@@ -233,7 +233,7 @@
     {
       "genero": "Drama",
       "tasa": 7.6,
-      "n": 525
+      "n": 526
     },
     {
       "genero": "Documental",
@@ -338,12 +338,12 @@
       "n": 5
     },
     {
-      "director": "Joel Coen",
-      "tasa": 14.3,
-      "n": 7
+      "director": "John Carpenter",
+      "tasa": 12.5,
+      "n": 8
     },
     {
-      "director": "Ethan Coen",
+      "director": "Joel Coen",
       "tasa": 12.5,
       "n": 8
     },
@@ -353,12 +353,12 @@
       "n": 8
     },
     {
-      "director": "John Carpenter",
-      "tasa": 12.5,
-      "n": 8
+      "director": "Wes Craven",
+      "tasa": 11.1,
+      "n": 9
     },
     {
-      "director": "Wes Craven",
+      "director": "Ethan Coen",
       "tasa": 11.1,
       "n": 9
     },
@@ -475,34 +475,34 @@
   ],
   "top_combos": [
     {
-      "director": "Phil Lord",
-      "actor": "Ice Cube",
+      "director": "Andrew Adamson",
+      "actor": "Mike Myers",
       "tasa": 100.0,
       "n": 2
     },
     {
-      "director": "Christopher Miller",
-      "actor": "Channing Tatum",
+      "director": "Andrew Adamson",
+      "actor": "Cameron Diaz",
       "tasa": 100.0,
       "n": 2
     },
     {
-      "director": "Quentin Tarantino",
-      "actor": "Harvey Keitel",
+      "director": "Andrew Adamson",
+      "actor": "Eddie Murphy",
       "tasa": 100.0,
       "n": 2
     },
     {
-      "director": "Chad Stahelski",
-      "actor": "Laurence Fishburne",
+      "director": "Ti West",
+      "actor": "Mia Goth",
       "tasa": 100.0,
       "n": 3
     },
     {
-      "director": "Christopher Miller",
-      "actor": "Jonah Hill",
+      "director": "Chad Stahelski",
+      "actor": "Keanu Reeves",
       "tasa": 100.0,
-      "n": 2
+      "n": 4
     }
   ],
   "clusters_anio": [
