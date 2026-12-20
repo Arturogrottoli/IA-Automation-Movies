@@ -7,8 +7,8 @@
     },
     {
       "genero": "Acción",
-      "tasa": 14.8,
-      "n": 236
+      "tasa": 14.7,
+      "n": 238
     },
     {
       "genero": "Familia",
@@ -22,8 +22,8 @@
     },
     {
       "genero": "Fantasía",
-      "tasa": 12.2,
-      "n": 90
+      "tasa": 12.0,
+      "n": 92
     }
   ],
   "top_decadas": [
@@ -49,8 +49,8 @@
     },
     {
       "decada": 1980,
-      "tasa": 9.5,
-      "n": 95
+      "tasa": 9.4,
+      "n": 96
     }
   ],
   "top_directores": [
@@ -70,12 +70,12 @@
       "n": 4
     },
     {
-      "director": "Bong Joon-ho",
+      "director": "Adolfo Aristarain",
       "tasa": 40.0,
       "n": 5
     },
     {
-      "director": "Adolfo Aristarain",
+      "director": "Bong Joon-ho",
       "tasa": 40.0,
       "n": 5
     },
@@ -85,12 +85,12 @@
       "n": 7
     },
     {
-      "director": "Asif Kapadia",
+      "director": "Danny Boyle",
       "tasa": 25.0,
       "n": 4
     },
     {
-      "director": "Danny Boyle",
+      "director": "Robert Eggers",
       "tasa": 25.0,
       "n": 4
     }
@@ -100,23 +100,23 @@
   "tasa_por_duracion": [
     {
       "rango": "<80",
-      "tasa": 6.4,
-      "n": 47
+      "tasa": 6.2,
+      "n": 48
     },
     {
       "rango": "80-95",
-      "tasa": 10.2,
-      "n": 295
+      "tasa": 10.1,
+      "n": 296
     },
     {
       "rango": "95-110",
       "tasa": 10.4,
-      "n": 366
+      "n": 367
     },
     {
       "rango": "110-125",
       "tasa": 8.6,
-      "n": 278
+      "n": 279
     },
     {
       "rango": "125-140",
@@ -138,35 +138,35 @@
   "variables_mas_importantes": [
     {
       "variable": "duracion",
-      "peso": 0.266
+      "peso": 0.257
     },
     {
       "variable": "decada",
-      "peso": 0.163
+      "peso": 0.173
     },
     {
       "variable": "Acción",
-      "peso": 0.082
-    },
-    {
-      "variable": "Historia",
-      "peso": 0.071
+      "peso": 0.081
     },
     {
       "variable": "Drama",
-      "peso": 0.07
+      "peso": 0.076
+    },
+    {
+      "variable": "Historia",
+      "peso": 0.065
     },
     {
       "variable": "Crimen",
-      "peso": 0.045
+      "peso": 0.053
     },
     {
       "variable": "Comedia",
-      "peso": 0.035
+      "peso": 0.043
     },
     {
       "variable": "Terror",
-      "peso": 0.034
+      "peso": 0.036
     }
   ],
   "genre_rate_full": [
@@ -177,8 +177,8 @@
     },
     {
       "genero": "Acción",
-      "tasa": 14.8,
-      "n": 236
+      "tasa": 14.7,
+      "n": 238
     },
     {
       "genero": "Familia",
@@ -192,13 +192,8 @@
     },
     {
       "genero": "Fantasía",
-      "tasa": 12.2,
-      "n": 90
-    },
-    {
-      "genero": "Terror",
-      "tasa": 11.7,
-      "n": 266
+      "tasa": 12.0,
+      "n": 92
     },
     {
       "genero": "Romance",
@@ -206,24 +201,29 @@
       "n": 86
     },
     {
+      "genero": "Terror",
+      "tasa": 11.6,
+      "n": 267
+    },
+    {
       "genero": "Comedia",
       "tasa": 11.4,
-      "n": 360
+      "n": 361
     },
     {
       "genero": "Ciencia ficción",
       "tasa": 10.6,
-      "n": 141
+      "n": 142
     },
     {
       "genero": "Suspense",
       "tasa": 10.5,
-      "n": 380
+      "n": 381
     },
     {
       "genero": "Misterio",
       "tasa": 8.5,
-      "n": 117
+      "n": 118
     },
     {
       "genero": "Aventura",
@@ -273,12 +273,12 @@
       "n": 4
     },
     {
-      "director": "Bong Joon-ho",
+      "director": "Adolfo Aristarain",
       "tasa": 40.0,
       "n": 5
     },
     {
-      "director": "Adolfo Aristarain",
+      "director": "Bong Joon-ho",
       "tasa": 40.0,
       "n": 5
     },
@@ -288,17 +288,12 @@
       "n": 7
     },
     {
-      "director": "Asif Kapadia",
-      "tasa": 25.0,
-      "n": 4
-    },
-    {
       "director": "Danny Boyle",
       "tasa": 25.0,
       "n": 4
     },
     {
-      "director": "Lucrecia Martel",
+      "director": "Robert Eggers",
       "tasa": 25.0,
       "n": 4
     },
@@ -308,7 +303,12 @@
       "n": 4
     },
     {
-      "director": "Robert Eggers",
+      "director": "Lucrecia Martel",
+      "tasa": 25.0,
+      "n": 4
+    },
+    {
+      "director": "Asif Kapadia",
       "tasa": 25.0,
       "n": 4
     },
@@ -323,12 +323,12 @@
       "n": 9
     },
     {
-      "director": "Tim Burton",
+      "director": "Edgar Wright",
       "tasa": 20.0,
       "n": 5
     },
     {
-      "director": "Edgar Wright",
+      "director": "Tim Burton",
       "tasa": 20.0,
       "n": 5
     },
@@ -336,11 +336,6 @@
       "director": "Adam McKay",
       "tasa": 20.0,
       "n": 5
-    },
-    {
-      "director": "John Carpenter",
-      "tasa": 12.5,
-      "n": 8
     },
     {
       "director": "Joel Coen",
@@ -353,12 +348,17 @@
       "n": 8
     },
     {
+      "director": "Ethan Coen",
+      "tasa": 11.1,
+      "n": 9
+    },
+    {
       "director": "Wes Craven",
       "tasa": 11.1,
       "n": 9
     },
     {
-      "director": "Ethan Coen",
+      "director": "John Carpenter",
       "tasa": 11.1,
       "n": 9
     },
@@ -373,6 +373,11 @@
       "n": 12
     },
     {
+      "director": "Christopher Nolan",
+      "tasa": 0.0,
+      "n": 8
+    },
+    {
       "director": "Ari Aster",
       "tasa": 0.0,
       "n": 4
@@ -383,9 +388,9 @@
       "n": 4
     },
     {
-      "director": "Christopher Nolan",
+      "director": "Alex de la iglesia",
       "tasa": 0.0,
-      "n": 8
+      "n": 4
     },
     {
       "director": "Antoine Fuqua",
@@ -475,22 +480,22 @@
   ],
   "top_combos": [
     {
-      "director": "Andrew Adamson",
-      "actor": "Mike Myers",
+      "director": "Chad Stahelski",
+      "actor": "Ian McShane",
       "tasa": 100.0,
       "n": 2
     },
     {
-      "director": "Andrew Adamson",
-      "actor": "Cameron Diaz",
+      "director": "Chad Stahelski",
+      "actor": "Lance Reddick",
       "tasa": 100.0,
-      "n": 2
+      "n": 3
     },
     {
-      "director": "Andrew Adamson",
-      "actor": "Eddie Murphy",
+      "director": "Chad Stahelski",
+      "actor": "Keanu Reeves",
       "tasa": 100.0,
-      "n": 2
+      "n": 4
     },
     {
       "director": "Ti West",
@@ -500,9 +505,9 @@
     },
     {
       "director": "Chad Stahelski",
-      "actor": "Keanu Reeves",
+      "actor": "Laurence Fishburne",
       "tasa": 100.0,
-      "n": 4
+      "n": 3
     }
   ],
   "clusters_anio": [
