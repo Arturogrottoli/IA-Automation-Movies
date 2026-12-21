@@ -29,8 +29,8 @@
   "top_decadas": [
     {
       "decada": 2000,
-      "tasa": 13.8,
-      "n": 181
+      "tasa": 13.7,
+      "n": 182
     },
     {
       "decada": 1970,
@@ -116,7 +116,7 @@
     {
       "rango": "110-125",
       "tasa": 8.6,
-      "n": 279
+      "n": 280
     },
     {
       "rango": "125-140",
@@ -138,11 +138,11 @@
   "variables_mas_importantes": [
     {
       "variable": "duracion",
-      "peso": 0.257
+      "peso": 0.263
     },
     {
       "variable": "decada",
-      "peso": 0.173
+      "peso": 0.169
     },
     {
       "variable": "Acción",
@@ -150,23 +150,23 @@
     },
     {
       "variable": "Drama",
-      "peso": 0.076
+      "peso": 0.078
     },
     {
       "variable": "Historia",
-      "peso": 0.065
+      "peso": 0.06
     },
     {
       "variable": "Crimen",
-      "peso": 0.053
+      "peso": 0.044
     },
     {
       "variable": "Comedia",
-      "peso": 0.043
+      "peso": 0.042
     },
     {
       "variable": "Terror",
-      "peso": 0.036
+      "peso": 0.038
     }
   ],
   "genre_rate_full": [
@@ -207,8 +207,8 @@
     },
     {
       "genero": "Comedia",
-      "tasa": 11.4,
-      "n": 361
+      "tasa": 11.3,
+      "n": 362
     },
     {
       "genero": "Ciencia ficción",
@@ -233,7 +233,7 @@
     {
       "genero": "Drama",
       "tasa": 7.6,
-      "n": 526
+      "n": 527
     },
     {
       "genero": "Documental",
@@ -480,34 +480,34 @@
   ],
   "top_combos": [
     {
-      "director": "Chad Stahelski",
-      "actor": "Ian McShane",
+      "director": "Christopher Miller",
+      "actor": "Channing Tatum",
       "tasa": 100.0,
       "n": 2
     },
     {
-      "director": "Chad Stahelski",
-      "actor": "Lance Reddick",
+      "director": "Quentin Tarantino",
+      "actor": "Harvey Keitel",
       "tasa": 100.0,
-      "n": 3
+      "n": 2
     },
     {
-      "director": "Chad Stahelski",
-      "actor": "Keanu Reeves",
+      "director": "Quentin Tarantino",
+      "actor": "Leonardo DiCaprio",
       "tasa": 100.0,
-      "n": 4
+      "n": 2
     },
     {
-      "director": "Ti West",
-      "actor": "Mia Goth",
+      "director": "Christopher Miller",
+      "actor": "Ice Cube",
       "tasa": 100.0,
-      "n": 3
+      "n": 2
     },
     {
-      "director": "Chad Stahelski",
-      "actor": "Laurence Fishburne",
+      "director": "Christopher Miller",
+      "actor": "Jonah Hill",
       "tasa": 100.0,
-      "n": 3
+      "n": 2
     }
   ],
   "clusters_anio": [
