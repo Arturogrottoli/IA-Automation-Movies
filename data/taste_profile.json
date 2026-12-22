@@ -17,8 +17,8 @@
     },
     {
       "genero": "Crimen",
-      "tasa": 12.8,
-      "n": 250
+      "tasa": 12.7,
+      "n": 251
     },
     {
       "genero": "Fantasía",
@@ -49,8 +49,8 @@
     },
     {
       "decada": 1980,
-      "tasa": 9.4,
-      "n": 96
+      "tasa": 9.3,
+      "n": 97
     }
   ],
   "top_directores": [
@@ -80,9 +80,9 @@
       "n": 5
     },
     {
-      "director": "Sidney Lumet",
-      "tasa": 28.6,
-      "n": 7
+      "director": "Robert Eggers",
+      "tasa": 25.0,
+      "n": 4
     },
     {
       "director": "Danny Boyle",
@@ -90,9 +90,9 @@
       "n": 4
     },
     {
-      "director": "Robert Eggers",
+      "director": "Sidney Lumet",
       "tasa": 25.0,
-      "n": 4
+      "n": 8
     }
   ],
   "duracion_revisitadas": 110.9,
@@ -115,8 +115,8 @@
     },
     {
       "rango": "110-125",
-      "tasa": 8.6,
-      "n": 280
+      "tasa": 8.5,
+      "n": 281
     },
     {
       "rango": "125-140",
@@ -138,23 +138,23 @@
   "variables_mas_importantes": [
     {
       "variable": "duracion",
-      "peso": 0.263
+      "peso": 0.271
     },
     {
       "variable": "decada",
       "peso": 0.169
     },
     {
-      "variable": "Acción",
-      "peso": 0.081
+      "variable": "Drama",
+      "peso": 0.073
     },
     {
-      "variable": "Drama",
-      "peso": 0.078
+      "variable": "Acción",
+      "peso": 0.071
     },
     {
       "variable": "Historia",
-      "peso": 0.06
+      "peso": 0.064
     },
     {
       "variable": "Crimen",
@@ -162,11 +162,11 @@
     },
     {
       "variable": "Comedia",
-      "peso": 0.042
+      "peso": 0.043
     },
     {
       "variable": "Terror",
-      "peso": 0.038
+      "peso": 0.041
     }
   ],
   "genre_rate_full": [
@@ -187,8 +187,8 @@
     },
     {
       "genero": "Crimen",
-      "tasa": 12.8,
-      "n": 250
+      "tasa": 12.7,
+      "n": 251
     },
     {
       "genero": "Fantasía",
@@ -233,7 +233,7 @@
     {
       "genero": "Drama",
       "tasa": 7.6,
-      "n": 527
+      "n": 528
     },
     {
       "genero": "Documental",
@@ -283,9 +283,9 @@
       "n": 5
     },
     {
-      "director": "Sidney Lumet",
-      "tasa": 28.6,
-      "n": 7
+      "director": "Robert Eggers",
+      "tasa": 25.0,
+      "n": 4
     },
     {
       "director": "Danny Boyle",
@@ -293,9 +293,9 @@
       "n": 4
     },
     {
-      "director": "Robert Eggers",
+      "director": "Sidney Lumet",
       "tasa": 25.0,
-      "n": 4
+      "n": 8
     },
     {
       "director": "Sam Raimi",
@@ -481,19 +481,7 @@
   "top_combos": [
     {
       "director": "Christopher Miller",
-      "actor": "Channing Tatum",
-      "tasa": 100.0,
-      "n": 2
-    },
-    {
-      "director": "Quentin Tarantino",
-      "actor": "Harvey Keitel",
-      "tasa": 100.0,
-      "n": 2
-    },
-    {
-      "director": "Quentin Tarantino",
-      "actor": "Leonardo DiCaprio",
+      "actor": "Jonah Hill",
       "tasa": 100.0,
       "n": 2
     },
@@ -505,7 +493,19 @@
     },
     {
       "director": "Christopher Miller",
-      "actor": "Jonah Hill",
+      "actor": "Channing Tatum",
+      "tasa": 100.0,
+      "n": 2
+    },
+    {
+      "director": "Chad Stahelski",
+      "actor": "Laurence Fishburne",
+      "tasa": 100.0,
+      "n": 3
+    },
+    {
+      "director": "Chad Stahelski",
+      "actor": "Ian McShane",
       "tasa": 100.0,
       "n": 2
     }
@@ -571,7 +571,7 @@
       ],
       "decada_prom": 2003.0,
       "duracion_prom": 110.1,
-      "tasa_revision_prom": 21.2
+      "tasa_revision_prom": 21.1
     },
     {
       "cluster": 2,
