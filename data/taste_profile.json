@@ -17,8 +17,8 @@
     },
     {
       "genero": "Crimen",
-      "tasa": 12.6,
-      "n": 254
+      "tasa": 12.5,
+      "n": 255
     },
     {
       "genero": "Fantasía",
@@ -34,8 +34,8 @@
     },
     {
       "decada": 1970,
-      "tasa": 12.7,
-      "n": 71
+      "tasa": 12.5,
+      "n": 72
     },
     {
       "decada": 2010,
@@ -45,7 +45,7 @@
     {
       "decada": 1990,
       "tasa": 10.2,
-      "n": 128
+      "n": 127
     },
     {
       "decada": 1980,
@@ -96,12 +96,12 @@
     }
   ],
   "duracion_revisitadas": 110.6,
-  "duracion_no_revisitadas": 109.5,
+  "duracion_no_revisitadas": 109.6,
   "tasa_por_duracion": [
     {
       "rango": "<80",
-      "tasa": 6.1,
-      "n": 49
+      "tasa": 6.2,
+      "n": 48
     },
     {
       "rango": "80-95",
@@ -111,7 +111,7 @@
     {
       "rango": "95-110",
       "tasa": 10.3,
-      "n": 368
+      "n": 370
     },
     {
       "rango": "110-125",
@@ -138,35 +138,35 @@
   "variables_mas_importantes": [
     {
       "variable": "duracion",
-      "peso": 0.262
+      "peso": 0.249
     },
     {
       "variable": "decada",
       "peso": 0.18
     },
     {
-      "variable": "Acción",
-      "peso": 0.076
+      "variable": "Drama",
+      "peso": 0.084
     },
     {
-      "variable": "Drama",
-      "peso": 0.075
+      "variable": "Acción",
+      "peso": 0.077
     },
     {
       "variable": "Historia",
-      "peso": 0.073
+      "peso": 0.071
     },
     {
       "variable": "Crimen",
-      "peso": 0.044
+      "peso": 0.047
     },
     {
       "variable": "Terror",
-      "peso": 0.037
+      "peso": 0.039
     },
     {
       "variable": "Comedia",
-      "peso": 0.035
+      "peso": 0.033
     }
   ],
   "genre_rate_full": [
@@ -187,8 +187,8 @@
     },
     {
       "genero": "Crimen",
-      "tasa": 12.6,
-      "n": 254
+      "tasa": 12.5,
+      "n": 255
     },
     {
       "genero": "Fantasía",
@@ -207,8 +207,8 @@
     },
     {
       "genero": "Comedia",
-      "tasa": 11.2,
-      "n": 365
+      "tasa": 11.3,
+      "n": 364
     },
     {
       "genero": "Ciencia ficción",
@@ -218,7 +218,7 @@
     {
       "genero": "Suspense",
       "tasa": 10.4,
-      "n": 383
+      "n": 384
     },
     {
       "genero": "Misterio",
@@ -238,7 +238,7 @@
     {
       "genero": "Drama",
       "tasa": 7.5,
-      "n": 530
+      "n": 531
     },
     {
       "genero": "Música",
@@ -517,7 +517,7 @@
     },
     {
       "anio": 2019,
-      "cluster": 1
+      "cluster": 0
     },
     {
       "anio": 2020,
@@ -525,7 +525,7 @@
     },
     {
       "anio": 2021,
-      "cluster": 1
+      "cluster": 0
     },
     {
       "anio": 2022,
@@ -541,7 +541,7 @@
     },
     {
       "anio": 2025,
-      "cluster": 0
+      "cluster": 1
     },
     {
       "anio": 2026,
@@ -552,26 +552,26 @@
     {
       "cluster": 0,
       "anios": [
-        2024,
-        2025
+        2019,
+        2021,
+        2024
       ],
-      "decada_prom": 2006.0,
-      "duracion_prom": 108.1,
-      "tasa_revision_prom": 21.9
+      "decada_prom": 2003.0,
+      "duracion_prom": 111.2,
+      "tasa_revision_prom": 25.5
     },
     {
       "cluster": 1,
       "anios": [
         2018,
-        2019,
-        2021,
         2022,
         2023,
+        2025,
         2026
       ],
-      "decada_prom": 2003.0,
-      "duracion_prom": 110.1,
-      "tasa_revision_prom": 21.1
+      "decada_prom": 2004.0,
+      "duracion_prom": 108.7,
+      "tasa_revision_prom": 18.8
     },
     {
       "cluster": 2,
