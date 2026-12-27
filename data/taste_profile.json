@@ -39,8 +39,8 @@
     },
     {
       "decada": 2010,
-      "tasa": 12.2,
-      "n": 362
+      "tasa": 12.1,
+      "n": 363
     },
     {
       "decada": 1990,
@@ -110,8 +110,8 @@
     },
     {
       "rango": "95-110",
-      "tasa": 10.3,
-      "n": 370
+      "tasa": 10.2,
+      "n": 371
     },
     {
       "rango": "110-125",
@@ -125,8 +125,8 @@
     },
     {
       "rango": "140-160",
-      "tasa": 6.7,
-      "n": 60
+      "tasa": 6.6,
+      "n": 61
     },
     {
       "rango": "160+",
@@ -138,15 +138,15 @@
   "variables_mas_importantes": [
     {
       "variable": "duracion",
-      "peso": 0.249
+      "peso": 0.252
     },
     {
       "variable": "decada",
-      "peso": 0.18
+      "peso": 0.186
     },
     {
       "variable": "Drama",
-      "peso": 0.084
+      "peso": 0.079
     },
     {
       "variable": "Acción",
@@ -154,7 +154,7 @@
     },
     {
       "variable": "Historia",
-      "peso": 0.071
+      "peso": 0.068
     },
     {
       "variable": "Crimen",
@@ -162,11 +162,11 @@
     },
     {
       "variable": "Terror",
-      "peso": 0.039
+      "peso": 0.042
     },
     {
       "variable": "Comedia",
-      "peso": 0.033
+      "peso": 0.034
     }
   ],
   "genre_rate_full": [
@@ -202,13 +202,13 @@
     },
     {
       "genero": "Romance",
-      "tasa": 11.5,
-      "n": 87
+      "tasa": 11.4,
+      "n": 88
     },
     {
       "genero": "Comedia",
-      "tasa": 11.3,
-      "n": 364
+      "tasa": 11.2,
+      "n": 365
     },
     {
       "genero": "Ciencia ficción",
@@ -218,7 +218,7 @@
     {
       "genero": "Suspense",
       "tasa": 10.4,
-      "n": 384
+      "n": 385
     },
     {
       "genero": "Misterio",
@@ -238,7 +238,7 @@
     {
       "genero": "Drama",
       "tasa": 7.5,
-      "n": 531
+      "n": 533
     },
     {
       "genero": "Música",
@@ -480,34 +480,34 @@
   ],
   "top_combos": [
     {
-      "director": "Christopher Miller",
-      "actor": "Jonah Hill",
+      "director": "Andrew Adamson",
+      "actor": "Mike Myers",
       "tasa": 100.0,
       "n": 2
     },
     {
-      "director": "Christopher Miller",
-      "actor": "Ice Cube",
+      "director": "Andrew Adamson",
+      "actor": "Eddie Murphy",
       "tasa": 100.0,
       "n": 2
     },
     {
-      "director": "Christopher Miller",
-      "actor": "Channing Tatum",
-      "tasa": 100.0,
-      "n": 2
-    },
-    {
-      "director": "Chad Stahelski",
-      "actor": "Laurence Fishburne",
+      "director": "Ti West",
+      "actor": "Mia Goth",
       "tasa": 100.0,
       "n": 3
     },
     {
-      "director": "Chad Stahelski",
-      "actor": "Keanu Reeves",
+      "director": "Quentin Tarantino",
+      "actor": "Leonardo DiCaprio",
       "tasa": 100.0,
-      "n": 4
+      "n": 2
+    },
+    {
+      "director": "Quentin Tarantino",
+      "actor": "Harvey Keitel",
+      "tasa": 100.0,
+      "n": 2
     }
   ],
   "clusters_anio": [
