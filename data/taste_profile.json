@@ -18,7 +18,7 @@
     {
       "genero": "Crimen",
       "tasa": 12.5,
-      "n": 255
+      "n": 256
     },
     {
       "genero": "Fantasía",
@@ -49,8 +49,8 @@
     },
     {
       "decada": 1980,
-      "tasa": 9.3,
-      "n": 97
+      "tasa": 9.2,
+      "n": 98
     }
   ],
   "top_directores": [
@@ -80,7 +80,7 @@
       "n": 5
     },
     {
-      "director": "Robert Eggers",
+      "director": "Lucrecia Martel",
       "tasa": 25.0,
       "n": 4
     },
@@ -90,13 +90,13 @@
       "n": 4
     },
     {
-      "director": "Sidney Lumet",
+      "director": "Robert Eggers",
       "tasa": 25.0,
-      "n": 8
+      "n": 4
     }
   ],
   "duracion_revisitadas": 110.6,
-  "duracion_no_revisitadas": 109.6,
+  "duracion_no_revisitadas": 109.7,
   "tasa_por_duracion": [
     {
       "rango": "<80",
@@ -116,7 +116,7 @@
     {
       "rango": "110-125",
       "tasa": 8.5,
-      "n": 281
+      "n": 282
     },
     {
       "rango": "125-140",
@@ -125,8 +125,8 @@
     },
     {
       "rango": "140-160",
-      "tasa": 6.6,
-      "n": 61
+      "tasa": 6.5,
+      "n": 62
     },
     {
       "rango": "160+",
@@ -138,23 +138,23 @@
   "variables_mas_importantes": [
     {
       "variable": "duracion",
-      "peso": 0.252
+      "peso": 0.258
     },
     {
       "variable": "decada",
-      "peso": 0.186
+      "peso": 0.181
     },
     {
       "variable": "Drama",
-      "peso": 0.079
+      "peso": 0.078
     },
     {
       "variable": "Acción",
-      "peso": 0.077
+      "peso": 0.075
     },
     {
       "variable": "Historia",
-      "peso": 0.068
+      "peso": 0.067
     },
     {
       "variable": "Crimen",
@@ -162,11 +162,11 @@
     },
     {
       "variable": "Terror",
-      "peso": 0.042
+      "peso": 0.039
     },
     {
       "variable": "Comedia",
-      "peso": 0.034
+      "peso": 0.035
     }
   ],
   "genre_rate_full": [
@@ -188,7 +188,7 @@
     {
       "genero": "Crimen",
       "tasa": 12.5,
-      "n": 255
+      "n": 256
     },
     {
       "genero": "Fantasía",
@@ -208,7 +208,7 @@
     {
       "genero": "Comedia",
       "tasa": 11.2,
-      "n": 365
+      "n": 366
     },
     {
       "genero": "Ciencia ficción",
@@ -238,7 +238,7 @@
     {
       "genero": "Drama",
       "tasa": 7.5,
-      "n": 533
+      "n": 535
     },
     {
       "genero": "Música",
@@ -253,7 +253,7 @@
     {
       "genero": "Bélica",
       "tasa": 0.0,
-      "n": 16
+      "n": 17
     }
   ],
   "dir_rate_full": [
@@ -283,7 +283,7 @@
       "n": 5
     },
     {
-      "director": "Robert Eggers",
+      "director": "Lucrecia Martel",
       "tasa": 25.0,
       "n": 4
     },
@@ -293,17 +293,12 @@
       "n": 4
     },
     {
-      "director": "Sidney Lumet",
-      "tasa": 25.0,
-      "n": 8
-    },
-    {
-      "director": "Sam Raimi",
+      "director": "Robert Eggers",
       "tasa": 25.0,
       "n": 4
     },
     {
-      "director": "Lucrecia Martel",
+      "director": "Sam Raimi",
       "tasa": 25.0,
       "n": 4
     },
@@ -316,6 +311,11 @@
       "director": "Martin Scorsese",
       "tasa": 24.0,
       "n": 25
+    },
+    {
+      "director": "Sidney Lumet",
+      "tasa": 22.2,
+      "n": 9
     },
     {
       "director": "Yorgos Lanthimos",
@@ -570,7 +570,7 @@
         2026
       ],
       "decada_prom": 2004.0,
-      "duracion_prom": 108.7,
+      "duracion_prom": 108.8,
       "tasa_revision_prom": 18.8
     },
     {
