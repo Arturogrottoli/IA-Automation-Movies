@@ -45,7 +45,7 @@
     {
       "decada": 1990,
       "tasa": 10.2,
-      "n": 127
+      "n": 128
     },
     {
       "decada": 1950,
@@ -121,7 +121,7 @@
     {
       "rango": "125-140",
       "tasa": 10.3,
-      "n": 116
+      "n": 117
     },
     {
       "rango": "140-160",
@@ -138,35 +138,35 @@
   "variables_mas_importantes": [
     {
       "variable": "duracion",
-      "peso": 0.256
+      "peso": 0.248
     },
     {
       "variable": "decada",
-      "peso": 0.18
+      "peso": 0.187
     },
     {
       "variable": "Drama",
-      "peso": 0.08
-    },
-    {
-      "variable": "Historia",
-      "peso": 0.072
+      "peso": 0.085
     },
     {
       "variable": "Acción",
-      "peso": 0.07
+      "peso": 0.078
+    },
+    {
+      "variable": "Historia",
+      "peso": 0.069
     },
     {
       "variable": "Crimen",
-      "peso": 0.05
+      "peso": 0.047
     },
     {
       "variable": "Terror",
-      "peso": 0.046
+      "peso": 0.037
     },
     {
       "variable": "Comedia",
-      "peso": 0.033
+      "peso": 0.031
     }
   ],
   "genre_rate_full": [
@@ -237,8 +237,8 @@
     },
     {
       "genero": "Drama",
-      "tasa": 7.5,
-      "n": 536
+      "tasa": 7.4,
+      "n": 537
     },
     {
       "genero": "Música",
@@ -480,34 +480,34 @@
   ],
   "top_combos": [
     {
-      "director": "Andrew Adamson",
-      "actor": "Mike Myers",
+      "director": "Chad Stahelski",
+      "actor": "Laurence Fishburne",
+      "tasa": 100.0,
+      "n": 3
+    },
+    {
+      "director": "Chad Stahelski",
+      "actor": "Ian McShane",
       "tasa": 100.0,
       "n": 2
     },
     {
-      "director": "Andrew Adamson",
-      "actor": "Eddie Murphy",
+      "director": "Chad Stahelski",
+      "actor": "Keanu Reeves",
       "tasa": 100.0,
-      "n": 2
+      "n": 4
     },
     {
-      "director": "Phil Lord",
-      "actor": "Channing Tatum",
+      "director": "Chad Stahelski",
+      "actor": "Lance Reddick",
       "tasa": 100.0,
-      "n": 2
+      "n": 3
     },
     {
-      "director": "Demian Rugna",
-      "actor": "Demián Salomón",
+      "director": "Ti West",
+      "actor": "Mia Goth",
       "tasa": 100.0,
-      "n": 2
-    },
-    {
-      "director": "Phil Lord",
-      "actor": "Ice Cube",
-      "tasa": 100.0,
-      "n": 2
+      "n": 3
     }
   ],
   "clusters_anio": [
