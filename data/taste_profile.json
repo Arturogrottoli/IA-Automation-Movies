@@ -480,34 +480,34 @@
   ],
   "top_combos": [
     {
-      "director": "Chad Stahelski",
-      "actor": "Laurence Fishburne",
-      "tasa": 100.0,
-      "n": 3
-    },
-    {
-      "director": "Chad Stahelski",
-      "actor": "Ian McShane",
+      "director": "Andrew Adamson",
+      "actor": "Mike Myers",
       "tasa": 100.0,
       "n": 2
     },
     {
-      "director": "Chad Stahelski",
-      "actor": "Keanu Reeves",
+      "director": "Andrew Adamson",
+      "actor": "Eddie Murphy",
       "tasa": 100.0,
-      "n": 4
+      "n": 2
     },
     {
-      "director": "Chad Stahelski",
-      "actor": "Lance Reddick",
+      "director": "Phil Lord",
+      "actor": "Channing Tatum",
       "tasa": 100.0,
-      "n": 3
+      "n": 2
     },
     {
-      "director": "Ti West",
-      "actor": "Mia Goth",
+      "director": "Demian Rugna",
+      "actor": "Demián Salomón",
       "tasa": 100.0,
-      "n": 3
+      "n": 2
+    },
+    {
+      "director": "Phil Lord",
+      "actor": "Ice Cube",
+      "tasa": 100.0,
+      "n": 2
     }
   ],
   "clusters_anio": [
